@@ -2,7 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { Analytics } from "@vercel/analytics/react";
-import './index.css';
+import './index.scss';
 import App from './App.jsx';
 
 function Main() {
@@ -15,8 +15,8 @@ function Main() {
       <div className="app-content transition">
         <App />
       </div>
-      <SpeedInsights token={vercelToken} projectId={vercelProjectId}/>
-      <Analytics/>
+      <SpeedInsights token={vercelToken} projectId={vercelProjectId} />
+      <Analytics />
     </StrictMode>
   );
 }

@@ -1,23 +1,15 @@
 import React from 'react';
-import './footer.css'; // Importa el archivo CSS
 
 function Footer() {
-  const scrollToSection = (id) => {
-    const section = document.getElementById(id);
-    if (section) {
-      section.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <footer className="footer">
       <div className="footer-content">
         <p>&copy; 2025 Héctor Vera. Todos los derechos reservados.</p>
         <div className="footer-links">
-          <span onClick={() => scrollToSection('quiensoy')}>Quién Soy</span>
-          <span onClick={() => scrollToSection('experiencia')}>Experiencia</span>
-          <span onClick={() => scrollToSection('proyectos')}>Proyectos</span>
-          <span onClick={() => scrollToSection('certificados')}>Certificados</span>
+          <a href="#quien-soy">Quién Soy</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#certificados">Certificados</a>
         </div>
       </div>
     </footer>
